@@ -1,50 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="header">
-        <h3>This is not a real online Service! Sign up to go to this stargazing at harddhiks house</h3>
-    </div>
+    <div class="outer-wrapper">
+        <div class="main-content-wrapper">
+            <div class="img-wrapper">
+                <img src="./Photos/tat-linh-nguyen-b5i31nsuMuM-unsplash.jpg" alt="Night Sky" width="600"
+                    height="960"></img>
+            </div>
+            <div class="header-form-wrapper">
+                <div class="header">
+                    <h3>This is not a real online Service! Sign up to go to this stargazing at harddhiks house</h3>
+                </div>
+                <form action="post">
+                    <div>
+                        <label for="first-name">Firt Name</label>
+                        <input id="first-name" name="first-name" type="text" minlength="1" maxlength="20"
+                            placeholder="John" />
+                    </div>
 
-    <form action="post">
-        <div>
-            <label for="first-name">Firt Name</label>
-            <input id="first-name" name="first-name" type="text" minlength="1" maxlength="20" placeholder="John" />
+                    <div>
+                        <label for="last-name">Last Name</label>
+                        <input type="text" name="last-name" id="last-name" placeholder="Smith" />
+                    </div>
+
+                    <div class="content-info">
+                        <label for="email">Email</label>
+                        <input type="text" name="email" id="email" placeholder="JohnSmith@gmail.com" />
+
+                        <label for="phone-number">Phone Number</label>
+                        <input type="text" name="phone-number" id="phone-number" placeholder="9295556724" />
+                    </div>
+
+                    <div class="password-sec">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" />
+
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" name="confirm-password" id="confirm-password" />
+                    </div>
+                    <button>Create Account</button>
+                </form>
+                <div class="Login">
+                    <p>Already have an account? <a href="/login">Log in</a></p>
+                </div>
+            </div>
         </div>
-
-        <div>
-            <label for="last-name">Last Name</label>
-            <input type="text" name="last-name" id="last-name" placeholder="Smith" />
+        <div class="footer">
+            <a href="https://unsplash.com/photos/milky-way-galaxy-over-dark-mountains-b5i31nsuMuM">Picture by: Tat
+                Linh
+                Nguyen</a>
         </div>
-
-        <div class="content-info">
-            <label for="email">Email</label>
-            <input type="text" name="email" id="email" placeholder="JohnSmith@gmail.com" />
-
-            <label for="phone-number">Phone Number</label>
-            <input type="text" name="phone-number" id="phone-number" placeholder="9295556724" />
-        </div>
-
-        <div class="password-sec">
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password"  />
-
-            <label for="confirm-password">Confirm Password</label>
-            <input type="password" name="confirm-password" id="confirm-password"  />
-        </div>
-        <button>Create Account</button>
-    </form>
-
-    <div class="Login">
-        <p>Already have an account? <a href="/login">Log in</a></p>
-    </div>
-
-    <div class="footer">
-        <a href="https://unsplash.com/photos/milky-way-galaxy-over-dark-mountains-b5i31nsuMuM">Picture by: Tat Linh Nguyen</a>
-    </div>
 </body>
+
 </html>
