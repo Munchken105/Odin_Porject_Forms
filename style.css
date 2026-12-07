@@ -19,11 +19,13 @@ body{
     min-height: 100vh;
     display: flex;
     flex-direction: row;
+    margin: 0;
 }
 .header-form-wrapper{
     display: flex;
     justify-content: center;
     flex-direction: column;
+    flex: 1;
 }
 
 .footer{
@@ -44,7 +46,6 @@ body{
 .img-wrapper{
     position: relative;
     display: inline-block;
-    margin-right: 100px;
 }
 
 .base-img{
@@ -89,15 +90,69 @@ body{
 
 
 .form-main-content{
-    box-shadow: white;
+    background-color: white;
+    color: black;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-form{
+    flex: 1;
+}
+
+.form-field{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field input{
+    width: 250px;
+    padding: 8px 12px;
+    border: 1px solid #E5E7Eb;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-field label{
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.form-row{
+    display: flex;
+    gap: 40px;
+}
+
+.form-title{
+    font-weight: bold;
+    font-size: larger;
+    margin: 0;
+}
+
+.main-form button{
+    margin-left: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+    color: white;
+    background-color: darkgreen;
+    border: black;
+
+    padding: 12px 40px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
 }
 
 
 
-
 /* login formatting */
-
-
+.Login{
+    padding-left: 40px;
+}
 .Login a{
     text-decoration: none;
     color: cadetblue;
