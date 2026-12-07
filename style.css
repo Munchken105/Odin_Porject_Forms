@@ -1,9 +1,22 @@
+@font-face {
+    font-family: 'MyCoffeeFont';
+    src: url('fonts/Script\ Notes.woff2');
+}
+/* General layout */
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #111;
+    color: whitesmoke;
+}
+
 .outer-wrapper{
     display: flex;
     flex-direction: column;
 }
 
 .main-content-wrapper{
+    min-height: 100vh;
     display: flex;
     flex-direction: row;
 }
@@ -11,4 +24,81 @@
     display: flex;
     justify-content: center;
     flex-direction: column;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    background-color: white;
+}
+.footer a{
+    text-decoration: none;
+    color: #111;
+}
+
+.footer a::after{
+    color: yellow;
+}
+
+.img-wrapper{
+    position: relative;
+    display: inline-block;
+    margin-right: 100px;
+}
+
+.base-img{
+    display: block;
+    height: 100vh;
+}
+
+.overlay-logo-div{
+    position: absolute;
+    top: 30%;
+    left: 0;
+    right: 0;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.overlay-logo{
+    display: block;
+    width: 80px;
+    height: auto;
+    color: whitesmoke;
+}
+
+.logo-text{
+    font-family: 'MyCoffeeFont', sans-serif;
+    color: whitesmoke;
+    font-size: 2rem;
+}
+
+/* form css */
+.form-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.form-main-content{
+    box-shadow: white;
+}
+
+
+
+
+/* login formatting */
+
+
+.Login a{
+    text-decoration: none;
+    color: cadetblue;
 }
